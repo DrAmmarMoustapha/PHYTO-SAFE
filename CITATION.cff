@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this software and include the exact Git commit used in your analysis."
+type: software
+title: "PHYTO-SAFE"
+version: "2.0"
+authors:
+  - name: "PHYTO-SAFE contributors"
+repository-code: "https://github.com/DrAmmarMoustapha/PHYTO-SAFE"
+license: MIT
+keywords:
+  - computational toxicology
+  - resource allocation
+  - scaffold validation
+  - machine learning

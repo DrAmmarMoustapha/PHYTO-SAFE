@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.csv -text linguist-generated=true
+*.svg -text linguist-generated=true
+*.json -text
