@@ -1,0 +1,16 @@
+panel,design,fold,split,n,groups,complete,positives
+ATG,outer,0,fit,1624,872,1593,2661.0
+ATG,outer,0,cal,742,1,734,1048.0
+ATG,outer,0,test,891,1,876,798.0
+ATG,outer,1,fit,1973,583,1936,2608.0
+ATG,outer,1,cal,542,290,533,851.0
+ATG,outer,1,test,742,1,734,1048.0
+ATG,outer,2,fit,2174,293,2140,2740.0
+ATG,outer,2,cal,541,291,530,916.0
+ATG,outer,2,test,542,290,533,851.0
+ATG,outer,3,fit,2175,292,2143,2697.0
+ATG,outer,3,cal,541,291,530,894.0
+ATG,outer,3,test,541,291,530,916.0
+ATG,outer,4,fit,1825,582,1797,2815.0
+ATG,outer,4,cal,891,1,876,798.0
+ATG,outer,4,test,541,291,530,894.0

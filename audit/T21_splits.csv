@@ -1,0 +1,16 @@
+panel,design,fold,split,n,groups,complete,positives
+T21,outer,0,fit,4347,2262,1274,4136.0
+T21,outer,0,cal,1449,13,686,915.0
+T21,outer,0,test,1618,1,929,502.0
+T21,outer,1,fit,4516,1509,1772,3359.0
+T21,outer,1,cal,1449,754,431,1279.0
+T21,outer,1,test,1449,13,686,915.0
+T21,outer,2,fit,4516,768,2049,2746.0
+T21,outer,2,cal,1449,754,409,1528.0
+T21,outer,2,test,1449,754,431,1279.0
+T21,outer,3,fit,4516,768,2046,2696.0
+T21,outer,3,cal,1449,754,434,1329.0
+T21,outer,3,test,1449,754,409,1528.0
+T21,outer,4,fit,4347,1521,1526,3722.0
+T21,outer,4,cal,1618,1,929,502.0
+T21,outer,4,test,1449,754,434,1329.0

@@ -1,0 +1,44 @@
+[
+  {
+    "file": "tox21.csv.gz",
+    "url": "https://deepchemdata.s3-us-west-1.amazonaws.com/datasets/tox21.csv.gz",
+    "bytes": 122925,
+    "sha256": "45d09792492ce049039dd24aa27b07fc79ce20c573187d4d90bcd178c0c0d360"
+  },
+  {
+    "file": "toxcast_data.csv.gz",
+    "url": "https://deepchemdata.s3-us-west-1.amazonaws.com/datasets/toxcast_data.csv.gz",
+    "bytes": 404948,
+    "sha256": "02c8b96da666884a13746e4891fc10b4f81f51fa14e0060df1db7da0223b46c6"
+  },
+  {
+    "file": "Ingredients_All.txt",
+    "url": "https://bidd.group/CMAUP/downloadFiles/CMAUPv2.0_download_Ingredients_All.txt",
+    "bytes": 25238280,
+    "sha256": "5b091ad0c4f8c576cfbd2b5ee5418dd25c1171ccaf2f9811acb558717f155c6f"
+  },
+  {
+    "file": "Plants.txt",
+    "url": "https://bidd.group/CMAUP/downloadFiles/CMAUPv2.0_download_Plants.txt",
+    "bytes": 648352,
+    "sha256": "74c41c5b1b85e041163c2b74ac74e400f49cd4696a8f8a2bb1d112da3fffe780"
+  },
+  {
+    "file": "Plant_Ingredient_Associations_allIngredients.txt",
+    "url": "https://bidd.group/CMAUP/downloadFiles/CMAUPv2.0_download_Plant_Ingredient_Associations_allIngredients.txt",
+    "bytes": 7973286,
+    "sha256": "a0a7321201b15f4465e615e97e6f01651e26db6a88c13faea47d8e337a7e598b"
+  },
+  {
+    "file": "sider.csv.gz",
+    "url": "https://deepchemdata.s3-us-west-1.amazonaws.com/datasets/sider.csv.gz",
+    "sha256": "4cc7ccb20dded475853c583596e227116c222c6ca7dbb40159bdbe9ee3f099b9",
+    "bytes": 34759
+  },
+  {
+    "file": "clintox.csv.gz",
+    "url": "https://deepchemdata.s3-us-west-1.amazonaws.com/datasets/clintox.csv.gz",
+    "sha256": "7324a84a180ad9068d3847677c85d58e8432e82b3ae6ac95cf0e98b3a58d9697",
+    "bytes": 19870
+  }
+]

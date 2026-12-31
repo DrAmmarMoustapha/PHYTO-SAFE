@@ -1,0 +1,19 @@
+{
+  "plants": 7865,
+  "links": 412761,
+  "ingredients": 60222,
+  "linked_keys": 59537,
+  "valid_links": 412405,
+  "T21": {
+    "broad": 1362,
+    "exact": 1228,
+    "exact_complete": 655,
+    "plants": 5335
+  },
+  "ATG": {
+    "broad": 788,
+    "exact": 743,
+    "exact_complete": 720,
+    "plants": 4467
+  }
+}

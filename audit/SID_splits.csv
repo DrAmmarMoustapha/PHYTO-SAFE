@@ -1,0 +1,16 @@
+panel,design,fold,split,n,groups,complete,positives
+SID,outer,0,fit,209,169,208,1040.0
+SID,outer,0,cal,70,54,70,360.0
+SID,outer,0,test,70,41,69,364.0
+SID,outer,1,fit,209,155,207,1086.0
+SID,outer,1,cal,70,55,70,318.0
+SID,outer,1,test,70,54,70,360.0
+SID,outer,2,fit,209,152,208,1067.0
+SID,outer,2,cal,70,57,69,379.0
+SID,outer,2,test,70,55,70,318.0
+SID,outer,3,fit,210,150,209,1042.0
+SID,outer,3,cal,69,57,69,343.0
+SID,outer,3,test,70,57,69,379.0
+SID,outer,4,fit,210,166,209,1057.0
+SID,outer,4,cal,70,41,69,364.0
+SID,outer,4,test,69,57,69,343.0

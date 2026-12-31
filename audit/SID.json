@@ -1,0 +1,31 @@
+{
+  "raw": 1427,
+  "rejected": 47,
+  "multifragment": 168,
+  "unique": 1326,
+  "no_observation": 0,
+  "conflicts": 115,
+  "retained": 1326,
+  "observed": 15797,
+  "active": 7437,
+  "complete": 1291,
+  "scaffolds": 789,
+  "largest": 114,
+  "overlap_removed": 977,
+  "retained_after_overlap": 349,
+  "tasks": [
+    "Hepatobiliary disorders",
+    "Eye disorders",
+    "Immune system disorders",
+    "Reproductive system and breast disorders",
+    "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+    "Endocrine disorders",
+    "Blood and lymphatic system disorders",
+    "Congenital, familial and genetic disorders",
+    "Renal and urinary disorders",
+    "Pregnancy, puerperium and perinatal conditions",
+    "Ear and labyrinth disorders",
+    "Cardiac disorders"
+  ],
+  "complete_after_overlap": 347
+}

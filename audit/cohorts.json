@@ -1,0 +1,32 @@
+{
+  "T21": {
+    "raw": 7831,
+    "rejected": 88,
+    "multifragment": 231,
+    "unique": 7414,
+    "no_observation": 0,
+    "conflicts": 132,
+    "retained": 7414,
+    "observed": 73688,
+    "active": 5553,
+    "complete": 2889,
+    "scaffolds": 2276,
+    "largest": 1618
+  },
+  "ATG": {
+    "raw": 8597,
+    "rejected": 115,
+    "multifragment": 1676,
+    "unique": 7863,
+    "no_observation": 4606,
+    "conflicts": 159,
+    "retained": 3257,
+    "observed": 84523,
+    "active": 4507,
+    "complete": 3203,
+    "scaffolds": 874,
+    "largest": 891
+  },
+  "shared_id": 2893,
+  "shared_scaffold_rows": 3195
+}

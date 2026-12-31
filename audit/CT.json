@@ -1,0 +1,16 @@
+{
+  "raw": 1484,
+  "rejected": 29,
+  "multifragment": 14,
+  "unique": 1369,
+  "no_observation": 50,
+  "conflicts": 50,
+  "retained": 1319,
+  "observed": 1319,
+  "active": 52,
+  "complete": 1319,
+  "scaffolds": 739,
+  "largest": 139,
+  "external_n": 133,
+  "new_scaffold": 77
+}
